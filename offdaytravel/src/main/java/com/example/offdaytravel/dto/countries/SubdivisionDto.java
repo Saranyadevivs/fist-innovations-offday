@@ -1,17 +1,11 @@
-package com.example.offdaytravel.dto;
+package com.example.offdaytravel.dto.countries;
 
-import lombok.Builder;
 import lombok.Data;
-
 import java.util.List;
 
 @Data
-@Builder
-public class SubdivisionResponseDto {
-
+public class SubdivisionDto {
     private String code;
-
     private String name;
-
     private List<String> languages;
 }
